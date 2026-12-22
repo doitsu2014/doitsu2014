@@ -10,6 +10,7 @@
 
 ## 🏆 2026 Highlight: my-aidlc
 
+---
 <p align="center">
   <a href="https://github.com/doitsu2014/my-aidlc"><img src="https://raw.githubusercontent.com/doitsu2014/my-aidlc/main/.github/banner.svg" alt="dtech-aidlc: a six-stage loop of Plan, Design, Build, Test, Deploy and Maintain, with a human gate between stages" width="100%"></a>
 </p>
