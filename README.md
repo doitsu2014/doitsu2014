@@ -8,6 +8,34 @@
   <a href="mailto:thd1152015@gmail.com"><img src="https://img.shields.io/badge/Email-thd1152015@gmail.com-D14836?style=flat-square&logo=gmail&logoColor=white" alt="Email"></a>
 </p>
 
+## 🏆 2026 Highlight: my-aidlc
+
+<p align="center">
+  <a href="https://github.com/doitsu2014/my-aidlc"><img src="https://raw.githubusercontent.com/doitsu2014/my-aidlc/main/.github/banner.svg" alt="dtech-aidlc: a six-stage loop of Plan, Design, Build, Test, Deploy and Maintain, with a human gate between stages" width="100%"></a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/doitsu2014/my-aidlc/releases"><img src="https://img.shields.io/github/v/release/doitsu2014/my-aidlc?style=flat-square&color=0e75b6" alt="Latest release"></a>
+  <img src="https://img.shields.io/badge/built%20with-Rust-b7410e?style=flat-square&logo=rust&logoColor=white" alt="Built with Rust">
+</p>
+
+**[my-aidlc](https://github.com/doitsu2014/my-aidlc)** is my main achievement of 2026: an AI-driven development lifecycle for Claude Code. Claude does the work of each stage and writes one artifact; a human approves the gate before the next stage starts.
+
+- 🔁 **Six stages, one shape:** Plan → Design → Build → Test → Deploy → Maintain, each with one command, one subagent, one artifact and one gate.
+- ✅ **Humans hold the gates by default:** delegating one is an explicit choice, and every artifact and decision is kept as an audit trail.
+- 🧩 **Three apps, one Rust core:** a CLI, an MCP server for Claude Code, and a web app with a board, intent review and monitor.
+- 🗂️ **One repo or many:** drive a single project, or run a hub that queues tasks and starts Claude sessions across repos.
+- 🔒 **Local-first:** it listens on `127.0.0.1` only, and state is Markdown, JSON and one SQLite file.
+
+📈 From first commit on 29 September to **v2.34.0** on 22 December 2026, in 230+ commits.
+
+<table>
+  <tr>
+    <td width="50%"><a href="https://github.com/doitsu2014/my-aidlc"><img src="https://raw.githubusercontent.com/doitsu2014/my-aidlc/main/.github/screenshots/board.png" alt="my-aidlc board with tasks in New, Active and Done"></a></td>
+    <td width="50%"><a href="https://github.com/doitsu2014/my-aidlc"><img src="https://raw.githubusercontent.com/doitsu2014/my-aidlc/main/.github/screenshots/intent.png" alt="my-aidlc intent review with the stage stepper and decision card"></a></td>
+  </tr>
+</table>
+
 ## 🚀 About Me
 
 I'm a full-stack engineer who approaches every system design-first — defining domain boundaries, data models, and API contracts before writing a line of code. I build with clean architecture (DDD, CQRS) and type-safe code, with a strong emphasis on maintainability, scalability, and operational reliability.
@@ -46,8 +74,7 @@ I'm a full-stack engineer who approaches every system design-first — defining 
 | Project                                                                        | What it is                                                                                                                       | Stack                                                            |
 | ------------------------------------------------------------------------------ | -------------------------------------------------------------------------------------------------------------------------------- | ---------------------------------------------------------------- |
 | **[Crypto Pocket Butler](https://github.com/doitsu2014/crypto-pocket-butler)** | Watch-only, auth-first multi-chain crypto portfolio dashboard — real-time P&L, FIFO cost basis, and compliance-ready tax reports | Rust · Axum · Tokio · Supabase · PostgreSQL · Next.js · Tailwind |
-| **My CMS**                                                                     | Self-hosted headless CMS with an admin studio, observability, and reverse-proxied deployments                                    | .NET · Supabase · PostgreSQL · Traefik · Grafana / Jaeger        |
-| .NET · SQL Server · Azure · Azure DevOps                         |
+| **[My CMS](https://github.com/doitsu2014/my-cms)** | Self-hosted, API-first publishing platform with a Rust gateway API, a React admin console and a public reader website | Rust · React · GraphQL · Supabase · PostgreSQL |
 | **Open Source**                                                                | A deliberate, compounding pipeline for contributing back to the projects I rely on                                               | Rust · TypeScript                                                |
 
 ## ✍️ Writing
